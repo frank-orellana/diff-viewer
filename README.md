@@ -6,7 +6,7 @@ It is executed completely in the browser, no server side processing at all, it i
 
 ## Instructions
 
-The usage is really simple, just paste the diff contents in the first textbox, and click on the process button and the diff will appear side by side on the two lower panes. You can check it out [here](https://tritium.cl/diff-viewer/diffviewer.html)
+The usage is really simple, just paste the diff contents in the first textbox, and click on the process button and the diff will appear side by side on the two lower panes. You can check it out [here](https://frank-orellana.github.io/diff-viewer/)
 
 If the diff contains differences of many files, these files will be shown in the dropdown for you to view individually:
 
