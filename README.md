@@ -23,3 +23,7 @@ Requirements: pnpm
 For testing: pnpm test
 
 node version: 24
+
+## License
+
+[MIT](LICENSE). The bundled libraries in `lib/` keep their own licenses.
